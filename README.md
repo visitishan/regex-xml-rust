@@ -1,4 +1,4 @@
-# regex-xml
+# regex-xml 🚀
 
 [![crates.io](https://img.shields.io/crates/v/regex-xml.svg)](https://crates.io/crates/regex-xml)
 [![docs.rs](https://img.shields.io/docsrs/regex-xml)](https://docs.rs/regex-xml)
