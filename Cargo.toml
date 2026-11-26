@@ -1,0 +1,30 @@
+[package]
+name = "regex-xml"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+authors = ["Ishan <visitishan@gmail.com>"]
+description = "A lightweight, fault-tolerant, text-first XML extraction library for Rust."
+readme = "README.md"
+license = "MIT"
+repository = "https://github.com/visitishan/regex-xml-rust"
+documentation = "https://docs.rs/regex-xml"
+exclude = ["benches/python_baseline.py", ".gitignore", ".github/"]
+keywords = ["xml", "regex", "parser", "extractor", "llm"]
+categories = ["text-processing", "parsing"]
+
+[lib]
+name = "regex_xml"
+path = "src/lib.rs"
+
+[dependencies]
+regex = "1.11.1"
+indexmap = "2.7.0"
+
+[dev-dependencies]
+proptest = "1.6.0"
+criterion = "0.5.1"
+
+[[bench]]
+name = "extract"
+harness = false

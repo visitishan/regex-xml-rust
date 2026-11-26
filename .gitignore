@@ -1,0 +1,10 @@
+# Rust build output
+/target/
+
+# Python baseline script cache
+__pycache__/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
