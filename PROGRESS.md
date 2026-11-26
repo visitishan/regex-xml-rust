@@ -6,7 +6,7 @@ See [`SPECIFICATION.md`](SPECIFICATION.md) for the full design.
 
 | Metric | Status |
 |---|---|
-| Current phase | Phase 7: release prep (code complete and verified locally) |
+| Current phase | Released: v0.1.0 is live on crates.io |
 | Crate name | `regex-xml` (`regex_xml` in code) |
 | Edition / MSRV | 2021 / 1.85 (declared; only verified on Rust 1.100.0) |
 | Dependencies | `regex`, `indexmap` (dev: `proptest`, `criterion`) |
@@ -54,10 +54,10 @@ See [`SPECIFICATION.md`](SPECIFICATION.md) for the full design.
 - [x] README: badges, LLM and `TagMatch` examples, performance comparison table, limitations, MSRV
 - [x] Pushed this folder to `visitishan/regex-xml-rust` as an SSH-signed commit (`c25619d`, GitHub shows Verified); CI (fmt, clippy, test, MSRV) is green
 - [x] MSRV CI job passes on GitHub (`cargo build --lib` on Rust 1.85)
-- [ ] Add the `CARGO_REGISTRY_TOKEN` secret to the GitHub repository
+- [x] Add the `CARGO_REGISTRY_TOKEN` secret to the GitHub repository (scoped token, `regex-xml` only)
 - [x] `cargo publish --dry-run` (27 files, 40.9 KiB compressed; package builds cleanly)
 - [x] CI job that builds the library on Rust 1.85 (MSRV check)
-- [ ] Re-check `regex-xml` availability, publish to crates.io (push tag `v0.1.0`)
+- [x] Re-check `regex-xml` availability, publish to crates.io: signed tag `v0.1.0` pushed, publish workflow green, crate live at https://crates.io/crates/regex-xml (v0.1.0, MIT, rust-version 1.85)
 
 ### Benchmarks
 
@@ -103,5 +103,6 @@ The GNU toolchain's bundled `dlltool` cannot build the import libraries that new
 | 2026-11-26 | First compile: everything built and all 148 tests passed on the first run. Applied `cargo fmt`; clippy clean with `-D warnings`. | Done |
 | 2026-11-26 | Benchmarked. A cloned `Regex` per call was costing ~25 us (fresh search cache each time); switched the cache to `Arc<Regex>`, added early exit for first-match lookups and copy avoidance. Rust is now faster than Python in all 6 scenarios. | Done |
 | 2026-11-26 | Raised MSRV from 1.74 to 1.85: `indexmap` 2.14 / `hashbrown` 0.17 declare `rust-version = 1.85`. | Done |
+| 2026-11-26 | Released `regex-xml` 0.1.0: pushed signed tag `v0.1.0`, the Publish workflow succeeded, and the crate is live on crates.io and docs.rs. | Done |
 | 2026-11-26 | Set up SSH commit signing, pushed the first commit `c25619d` to `visitishan/regex-xml-rust`. GitHub verifies the signature; the first CI run passed (check + MSRV 1.85). | Done |
 | 2026-11-26 | Restructured for the new standalone repo `visitishan/regex-xml-rust` (workflows moved into this folder, repository URL, PyPI-based baseline script). Added the performance table and a verified Limitations section to the README. 150 tests pass (12 doctests). | Done |

@@ -5,7 +5,7 @@
 [![CI](https://github.com/visitishan/regex-xml-rust/actions/workflows/ci.yml/badge.svg)](https://github.com/visitishan/regex-xml-rust/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-A lightweight, fault-tolerant, text-first XML extraction library for Rust.
+A lightweight, fault-tolerant, text-first XML extraction library for Rust. Available on crates.io: **[crates.io/crates/regex-xml](https://crates.io/crates/regex-xml)**.
 
 `regex-xml` is the native Rust port of the Python library [regexml](https://github.com/visitishan/regexml) ([PyPI](https://pypi.org/project/regexml/)). It is pure Rust and needs no Python at build time or at runtime. In the benchmarks below it is 1.5x to 35x faster than the Python version.
 
@@ -23,6 +23,8 @@ Strict XML parsers reject incomplete or malformed markup. `regex-xml` treats XML
 - **Small dependency set:** only `regex` and `indexmap`.
 
 ## Installation
+
+Published on [crates.io](https://crates.io/crates/regex-xml). Add it to your project with:
 
 ```sh
 cargo add regex-xml
@@ -240,7 +242,9 @@ These come from the text-first design and match the Python library's behaviour:
 
 ## Documentation
 
+- Crate on crates.io: [crates.io/crates/regex-xml](https://crates.io/crates/regex-xml)
 - API reference: [docs.rs/regex-xml](https://docs.rs/regex-xml)
+- Source code: [github.com/visitishan/regex-xml-rust](https://github.com/visitishan/regex-xml-rust)
 - Design and behaviour details: [`SPECIFICATION.md`](SPECIFICATION.md)
 - Development progress: [`PROGRESS.md`](PROGRESS.md)
 
